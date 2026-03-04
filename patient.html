@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Patient Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="patient-page" >
+  <div class="container">
+    <h2>Patient Dashboard</h2>
+
+    <h3>Book Appointment</h3>
+    <input type="text" id="patientNameApp" placeholder="Enter Patient Name">
+    <input type="date" id="appointmentDate">
+    <input type="time" id="appointmentTime">
+    <select id="doctorSelect"></select>
+    <button onclick="bookAppointment()">Book</button>
+
+    <h3>Appointments</h3>
+    <pre id="appointments"></pre>
+    <a href="login.html"><button>Logout</button></a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

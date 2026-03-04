@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Patient Details</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .container {
+      width: 90%;
+      margin: 50px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background: #0077cc;
+      color: #fff;
+    }
+    h2 {
+      text-align: center;
+      color: #0077cc;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #0077cc;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+    .btn:hover {
+      background: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>All Patient Details</h2>
+    <table id="patientTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Disease</th>
+          <th>Doctor</th>
+          <th>Date</th>
+          <th>Time</th>
+          <th>Token</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <a href="admin.html" class="btn">⬅ Back to Dashboard</a>
+  </div>
+
+  <script>
+    const patients = JSON.parse(localStorage.getItem("patients")) || [];
+    const tbody = document.querySelector("#patientTable tbody");
+
+    patients.forEach(p => {
+      const row = `
+        <tr>
+          <td>${p.name || "-"}</td>
+          <td>${p.age || "-"}</td>
+          <td>${p.disease || "-"}</td>
+          <td>${p.doctor || "-"}</td>
+          <td>${p.date || "-"}</td>
+          <td>${p.time || "-"}</td>
+          <td>${p.token || "-"}</td>
+        </tr>`;
+      tbody.innerHTML += row;
+    });
+  </script>
+</body>
+</html>

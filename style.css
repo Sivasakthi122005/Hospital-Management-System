@@ -1,0 +1,163 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 400px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+}
+
+input, button, select {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.section {
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+pre {
+  background: #f2f2f2;
+  padding: 10px;
+  border-radius: 5px;
+}body.login-page {
+  background: url("hospital-building-with-ambulance-emergency-car-on-cityscape-background-cartoon-illustration-vector.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+body.admin-page {
+  background: url("hospital-building-with-ambulance-emergency-car-on-cityscape-background-cartoon-illustration-vector.jpg") no-repeat center center fixed;
+  background-size: cover;
+}body.patient-page {
+  background: url("hospital-building-with-ambulance-emergency-car-on-cityscape-background-cartoon-illustration-vector.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+/* Reset */
+body, h1, h2, h3, p, ul {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+body {
+  line-height: 1.6;
+  background: #fff;
+}
+
+/* Navbar */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #0077cc;
+}
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+header nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 120px 50px 50px; /* extra top padding for fixed navbar */
+}
+.hero-text {
+  max-width: 50%;
+}
+.hero-text h1 {
+  font-size: 2.5rem;
+}
+.hero-text span {
+  color: #0077cc;
+}
+.hero-img img {
+  width: 400px;
+}
+.btn {
+  display: inline-block;
+  background: #0077cc;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-top: 15px;
+  text-decoration: none;
+}
+
+/* Info Sections */
+.info {
+  padding: 40px 50px;
+  text-align: center;
+}
+.info h2 {
+  margin-bottom: 20px;
+  color: #0077cc;
+}
+
+/* Doctors Grid */
+.doctor-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.doctor-card {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  width: 220px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.doctor-card img {
+  width: 100%;
+  border-radius: 10px;
+}
